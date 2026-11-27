@@ -1,3 +1,5 @@
+> **فارسی:** نسخهٔ فارسی و راست‌چین همین پروژه در [Milivonfigos4-1](https://github.com/miladjahani/Milivonfigos4-1) قرار دارد.
+
 # MiliconfigOS v4.0
 
 An honest, auditable control plane for proxy configurations on **Cloudflare Workers + D1**.
